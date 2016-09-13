@@ -25,5 +25,8 @@ This application will attempt to solve a number of problems:
 * Connect residents directly with the relevant organisation, contact point or system in which they should report their problem
 * Help residents accurately report a problem, e.g. by pin-pointing a specific area or piece of local infrastructure that is affected
 * Help support staff in local housing associations and the council support residents that are contacting them
+* Avoid people contacting the wrong organisation and being bounced between different support lines
 
 The application will initially draw on open data provided by Bath & North East Somerset council and Curo.
+
+The idea for the application came from discussions with Curo who have highlighted that the issue of ownership and maintenance of areas of the city is a recurring problem when supporting residents. We'd like to help address that. Informal discussion with local councillors also suggests that this type of tool would be useful in their work
