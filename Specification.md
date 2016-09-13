@@ -37,6 +37,8 @@ Data:
 
 * Allow data to be provided by multiple organisations, e.g. B&NES and Curo
 * Allow for configuration of contact points for each uniquely identified organisation
+* Raw data should be published as openly licensed layers
+* Process raw data to create customised layers for this application
 * Tag each polygon in a layer with the name and unique identifier of the owner organisation and a sensible "description" attribute for each item
 * Ensure we have a repeatable workflow for regenerating the layers for the UI, to allow for data corrections, additions, etc.
 * If necessary, support merging layers together, e.g creating a single green space layer with polygons from B&NES and Curo
