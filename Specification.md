@@ -2,7 +2,7 @@ This page has a high-level specification for how the application could work.
 
 "As a user I want to know who maintains this piece of land (or road, or tree) so I can report a problem directly to them"
 
-## User Story 1
+## User Stories
 
 Wendy walks home along a local pathway. It's getting towards the end of summer and she wants to report that the hedges and borders are overgrown and need cutting back. At her computer she opens the "Who You Going To Call" (WYGTC) application. It displays a map of the city. She uses the map to find the pathway, panning and zooming until she finds the right spot.
 
@@ -44,4 +44,3 @@ Data:
 General:
 
 * Include Google Analytics so we can track level of usage of page and also click throughs on contact links, etc
-
